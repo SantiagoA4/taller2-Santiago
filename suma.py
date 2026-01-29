@@ -1,9 +1,9 @@
 
 def suma(a,b):
     
-    c = a+ b 
+    c = a + b 
     
-    return c
+    return " La suma es: " + str(c)
 
 
     
