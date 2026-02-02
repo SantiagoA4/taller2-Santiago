@@ -3,7 +3,7 @@ def suma(a,b):
     
     c = a + b 
     
-    return " La suma es: " + str(c)
+    return " La suma de " + str(a) + " y " + str(b) + " es: " + str(c)
 
 
     
